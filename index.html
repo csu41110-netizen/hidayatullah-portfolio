@@ -1,0 +1,1504 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Profil Sekolah — Sekolah Integral Al Amin Hidayatullah Timika (2024–2026)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,700&family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            display: ['Playfair Display', 'Georgia', 'serif'],
+            script: ['Cormorant Garamond', 'Georgia', 'serif'],
+            crest: ['Cinzel', 'Georgia', 'serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            ivory: '#FBF9F5',
+            obsidian: '#090D0C',
+            emeraldDeep: '#0B3527',
+            emeraldMid: '#154D3B',
+            ochre: '#C7923E',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --spotlight-x: 50%;
+      --spotlight-y: 20%;
+    }
+    html, body {
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.4s cubic-bezier(0.22, 1, 0.36, 1), color 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Ambient Cursor Spotlight (Desktop Pointer Only) */
+    @media (hover: hover) and (pointer: fine) {
+      .ambient-spotlight {
+        background: radial-gradient(600px circle at var(--spotlight-x) var(--spotlight-y), rgba(199, 146, 62, 0.08), transparent 45%);
+      }
+      html.dark .ambient-spotlight {
+        background: radial-gradient(600px circle at var(--spotlight-x) var(--spotlight-y), rgba(16, 185, 129, 0.08), transparent 45%);
+      }
+    }
+
+    /* Hide scrollbar on horizontal pill nav */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Varied Page & Text Entrance Animations */
+    @keyframes textDescendBold {
+      0% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideInRight {
+      0% { opacity: 0; transform: translateX(20px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes zoomSoft {
+      0% { opacity: 0; transform: scale(0.97); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes riseUp {
+      0% { opacity: 0; transform: translateY(16px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .reveal-text { animation: textDescendBold 0.65s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .reveal-delay-1 { animation-delay: 0.06s; }
+    .reveal-delay-2 { animation-delay: 0.14s; }
+    .reveal-delay-3 { animation-delay: 0.22s; }
+    .reveal-delay-4 { animation-delay: 0.3s; }
+
+    .trans-descend { animation: textDescendBold 0.42s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .trans-slide { animation: slideInRight 0.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .trans-zoom { animation: zoomSoft 0.38s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .trans-rise { animation: riseUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-text, .trans-descend, .trans-slide, .trans-zoom, .trans-rise, .ticker-track {
+        animation: none !important;
+      }
+    }
+
+    .btn-tactile {
+      transition: transform 0.12s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      touch-action: manipulation;
+    }
+    .btn-tactile:active { transform: scale(0.97); }
+
+    @keyframes themeSwish {
+      0% { opacity: 0.6; transform: scale(0.9) translateX(-12%); }
+      50% { opacity: 0.32; transform: scale(1.04) translateX(0%); }
+      100% { opacity: 0; transform: scale(1.14) translateX(12%); }
+    }
+    .swish-active { animation: themeSwish 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+    /* Scrolling Marquee Ticker ("Teks Gulir") */
+    @keyframes tickerScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: tickerScroll 36s linear infinite;
+    }
+    .ticker-paused { animation-play-state: paused; }
+    .ticker-wrap:hover .ticker-track { animation-play-state: paused; }
+
+    /* Compact / Ringkas Mode */
+    body.ringkas-mode .detail-long { display: none; }
+    body.ringkas-mode .ringkas-only { display: block; }
+    .ringkas-only { display: none; }
+
+    .tilt-card {
+      transition: transform 0.2s ease-out, box-shadow 0.25s ease;
+    }
+
+    .subtle-grid {
+      background-image: radial-gradient(rgba(11, 53, 39, 0.07) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    html.dark .subtle-grid {
+      background-image: radial-gradient(rgba(199, 146, 62, 0.1) 1px, transparent 1px);
+    }
+
+    .editorial-frame {
+      box-shadow: 0 12px 32px -18px rgba(11, 53, 39, 0.16);
+    }
+    html.dark .editorial-frame {
+      box-shadow: 0 14px 36px -18px rgba(0, 0, 0, 0.6);
+    }
+
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(199, 146, 62, 0.45); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(199, 146, 62, 0.75); }
+  </style>
+</head>
+<body class="bg-ivory text-[#161D1B] dark:bg-obsidian dark:text-stone-100 selection:bg-emeraldDeep selection:text-white min-h-screen flex flex-col pb-16 sm:pb-0">
+
+  <!-- Ambient Cursor Glow -->
+  <div id="ambient-glow" class="ambient-spotlight pointer-events-none fixed inset-0 z-30"></div>
+
+  <!-- Theme Swish Overlay -->
+  <div id="theme-swish-overlay" class="pointer-events-none fixed inset-0 z-50 opacity-0 bg-gradient-to-r from-emeraldDeep/40 via-ochre/30 to-transparent dark:from-amber-200/20 dark:via-emerald-400/20"></div>
+
+  <!-- Reading Progress Bar -->
+  <div class="fixed top-0 left-0 right-0 z-50 h-1 bg-stone-200/70 dark:bg-stone-800/70">
+    <div id="progress-bar" class="h-full bg-gradient-to-r from-emeraldDeep via-ochre to-emeraldMid transition-all duration-300" style="width: 10%;"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 border-b border-stone-200/80 dark:border-stone-800/90 bg-ivory/95 dark:bg-obsidian/95 backdrop-blur-xl transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
+      <!-- Brand Button -->
+      <button type="button" data-goto="beranda" class="btn-tactile flex items-center gap-2 text-left min-w-0 shrink-0">
+        <img src="https://cdn.s.id/images/b1a902cc-4cf8-4687-9878-6151f3861f5d_980x980.png" alt="Logo Pendidikan Integral Berbasis Tauhid" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl object-contain bg-white p-0.5 border border-ochre/40 shadow-sm shrink-0" />
+        <span class="hidden w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-emeraldDeep text-white flex items-center justify-center shrink-0 font-bold text-xs">AA</span>
+        <div class="min-w-0">
+          <div class="font-crest text-xs font-bold tracking-wide text-emeraldDeep dark:text-emerald-300 truncate">Al Amin Timika</div>
+          <div class="text-[10px] font-mono text-stone-500 dark:text-stone-400 hidden sm:block">2024–2026</div>
+        </div>
+      </button>
+
+      <!-- Responsive Scrollable Nav (Comfortable on Laptop, Tablet, Desktop) -->
+      <nav aria-label="Navigasi Halaman" class="hidden md:flex items-center gap-0.5 text-[11px] font-semibold bg-stone-100/90 dark:bg-stone-900/90 p-1 rounded-xl border border-stone-200/80 dark:border-stone-800 overflow-x-auto no-scrollbar max-w-[54vw] lg:max-w-none">
+        <button type="button" data-goto="beranda" class="nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0">Beranda</button>
+        <button type="button" data-goto="sambutan" class="nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0">Sambutan</button>
+        <button type="button" data-goto="visi-misi" class="nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0">Visi &amp; Misi</button>
+        <button type="button" data-goto="keunggulan" class="nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0">Keunggulan</button>
+        <button type="button" data-goto="satuan" class="nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0">Satuan</button>
+        <button type="button" data-goto="perkembangan" class="nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0">Perkembangan</button>
+        <button type="button" data-goto="galeri" class="nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0">Galeri</button>
+        <button type="button" data-goto="prestasi" class="nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0">Prestasi</button>
+        <button type="button" data-goto="bakat-karya" class="nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0">Bakat &amp; Karya</button>
+        <button type="button" data-goto="kontak" class="nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0">Kontak</button>
+      </nav>
+
+      <!-- Controls -->
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <button id="btn-ringkas" type="button" aria-pressed="false" class="btn-tactile min-h-[36px] inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold border border-stone-300/90 dark:border-stone-700 bg-white dark:bg-stone-900 hover:border-ochre">
+          <i data-lucide="zap" class="w-3.5 h-3.5 text-ochre"></i>
+          <span id="ringkas-label">Ringkas</span>
+        </button>
+
+        <button id="btn-open-search" type="button" aria-label="Cari informasi" class="btn-tactile min-h-[36px] min-w-[36px] flex items-center justify-center rounded-xl border border-stone-300/90 dark:border-stone-700 bg-white dark:bg-stone-900 hover:border-ochre">
+          <i data-lucide="search" class="w-3.5 h-3.5 text-ochre"></i>
+        </button>
+
+        <button id="btn-print" type="button" aria-label="Cetak Profil" class="btn-tactile hidden sm:flex min-h-[36px] min-w-[36px] items-center justify-center rounded-xl border border-stone-300/90 dark:border-stone-700 bg-white dark:bg-stone-900 hover:border-ochre">
+          <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+          <span class="sr-only">Cetak Profil</span>
+        </button>
+
+        <button id="btn-sound-toggle" type="button" aria-label="Suara SFX" class="btn-tactile min-h-[36px] min-w-[36px] flex items-center justify-center rounded-xl border border-stone-300/90 dark:border-stone-700 bg-white dark:bg-stone-900 hover:border-ochre">
+          <i id="icon-sound-on" data-lucide="volume-2" class="w-3.5 h-3.5 text-emeraldDeep dark:text-emerald-400"></i>
+          <i id="icon-sound-off" data-lucide="volume-x" class="w-3.5 h-3.5 hidden text-stone-400"></i>
+          <span class="sr-only" id="sound-label">Suara</span>
+        </button>
+
+        <button id="btn-theme-toggle" type="button" aria-label="Ubah mode putih atau hitam" class="btn-tactile min-h-[36px] inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold border border-stone-300/90 dark:border-stone-700 bg-white dark:bg-stone-900 hover:border-ochre">
+          <i id="theme-icon-sun" data-lucide="sun" class="w-3.5 h-3.5 hidden dark:block text-amber-400"></i>
+          <i id="theme-icon-moon" data-lucide="moon" class="w-3.5 h-3.5 block dark:hidden text-emeraldDeep"></i>
+          <span id="theme-label" class="hidden xs:inline sm:inline">Putih</span>
+        </button>
+
+        <button id="btn-mobile-menu" type="button" aria-label="Daftar halaman" aria-expanded="false" class="md:hidden btn-tactile min-h-[36px] min-w-[36px] flex items-center justify-center rounded-xl border border-stone-300/90 dark:border-stone-700 bg-white dark:bg-stone-900">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Scrolling Marquee Ticker ("Teks Gulir") -->
+    <div class="border-t border-stone-200/70 dark:border-stone-800 bg-emeraldDeep text-white text-[11px] font-mono h-8 flex items-center overflow-hidden">
+      <button id="btn-ticker-toggle" type="button" aria-label="Jeda atau lanjutkan teks gulir" class="btn-tactile shrink-0 h-full px-3 bg-ochre text-white font-bold flex items-center gap-1.5 z-10">
+        <i id="ticker-icon-pause" data-lucide="pause" class="w-3 h-3"></i>
+        <i id="ticker-icon-play" data-lucide="play" class="w-3 h-3 hidden"></i>
+        <span>INFO</span>
+      </button>
+      <div class="ticker-wrap flex-1 overflow-hidden">
+        <div id="ticker-track" class="ticker-track gap-12 px-4">
+          <span>★ AiMO 2026 Vietnam: Medali Perunggu — M. Harun Gani Wahid (Kelas IX SMP) dari ±3.000 peserta / 24 negara</span>
+          <span>★ Akreditasi A: SD Integral Al Amin (s.d. 2026) &amp; TK Integral Al-Amiin I</span>
+          <span>★ Tahfidz Al-Qur'an Bersyahadah hingga 10 Juz &amp; Pidato 3 Bahasa (Arab, Inggris, Indonesia)</span>
+          <span>★ Gelar Karya P5 &amp; Pelatihan Canva SMA Integral Hidayatullah (2025)</span>
+          <span>★ AiMO 2026 Vietnam: Medali Perunggu — M. Harun Gani Wahid (Kelas IX SMP) dari ±3.000 peserta / 24 negara</span>
+          <span>★ Akreditasi A: SD Integral Al Amin (s.d. 2026) &amp; TK Integral Al-Amiin I</span>
+          <span>★ Tahfidz Al-Qur'an Bersyahadah hingga 10 Juz &amp; Pidato 3 Bahasa (Arab, Inggris, Indonesia)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile 10-Page Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-stone-200 dark:border-stone-800 bg-ivory dark:bg-obsidian px-3 py-3 grid grid-cols-2 gap-1.5 max-h-[65vh] overflow-y-auto shadow-lg">
+      <button type="button" data-goto="beranda" class="mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold">01. Beranda</button>
+      <button type="button" data-goto="sambutan" class="mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold">02. Sambutan</button>
+      <button type="button" data-goto="visi-misi" class="mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold">03. Visi &amp; Misi</button>
+      <button type="button" data-goto="keunggulan" class="mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold">04. Keunggulan</button>
+      <button type="button" data-goto="satuan" class="mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold">05. Satuan</button>
+      <button type="button" data-goto="perkembangan" class="mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold">06. Perkembangan</button>
+      <button type="button" data-goto="galeri" class="mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold">07. Galeri</button>
+      <button type="button" data-goto="prestasi" class="mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold">08. Prestasi</button>
+      <button type="button" data-goto="bakat-karya" class="mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold">09. Bakat &amp; Karya</button>
+      <button type="button" data-goto="kontak" class="mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold">10. Kontak</button>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- HALAMAN 01: BERANDA -->
+    <section data-page="beranda" class="page-view subtle-grid pt-2 pb-10 sm:py-12 relative overflow-hidden">
+      <!-- Teks Tak Terlihat di Halaman 1 -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 mb-3 text-right">
+        <span class="font-mono text-[10px] tracking-widest text-ivory dark:text-obsidian opacity-[0.04] hover:opacity-75 hover:text-stone-500 dark:hover:text-stone-400 transition-all duration-300 select-none cursor-default">
+          dari:Muhammad kaisar asyam
+        </span>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-8 sm:space-y-10 relative z-10">
+        <!-- Ringkas Mode Quick Banner -->
+        <div class="ringkas-only rounded-2xl border border-ochre/40 bg-ochre/10 px-4 py-3 text-xs font-medium text-emeraldDeep dark:text-amber-200">
+          <strong>Mode Ringkas Aktif:</strong> Menampilkan poin inti tiap halaman secara padat. Klik tombol <strong>Ringkas</strong> lagi untuk kembali ke detail lengkap.
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 items-center">
+          <div class="lg:col-span-7 space-y-5">
+            <div class="reveal-text inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-mono font-semibold uppercase tracking-wider bg-emeraldDeep/10 dark:bg-emerald-500/15 text-emeraldDeep dark:text-emerald-300 border border-emeraldDeep/20">
+              <span class="w-2 h-2 rounded-full bg-ochre animate-pulse"></span>
+              <span>Halaman 01 / 10 · Data 2024–2026</span>
+            </div>
+
+            <div class="space-y-2.5">
+              <p class="reveal-text reveal-delay-1 font-crest text-[11px] sm:text-sm font-bold uppercase tracking-[0.2em] text-ochre">
+                Yayasan Pondok Pesantren Hidayatullah Mimika · AG0471
+              </p>
+              <h1 class="reveal-text reveal-delay-2 font-display text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight text-emeraldDeep dark:text-white leading-[1.1]">
+                Sekolah Integral Al Amin <span class="italic font-semibold text-ochre block sm:inline">Hidayatullah Timika</span>
+              </h1>
+            </div>
+
+            <p class="reveal-text reveal-delay-3 detail-long text-sm sm:text-lg text-stone-700 dark:text-stone-300 leading-relaxed max-w-2xl">
+              Kompleks pendidikan terpadu berbasis tauhid di <span class="font-semibold text-emeraldDeep dark:text-emerald-300">Jl. Poros Mapurujaya KM 09, Kec. Wania, Kab. Mimika, Papua Tengah</span>—mengintegrasikan tahfidz Al-Qur'an bersyahadah hingga 10 juz, pidato tiga bahasa, dan pembinaan olimpiade internasional.
+            </p>
+
+            <div class="reveal-text reveal-delay-3 flex flex-wrap gap-2 text-[11px] font-mono">
+              <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-stone-700 dark:text-stone-300">✦ Akreditasi A (SD &amp; TK I)</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-stone-700 dark:text-stone-300">✦ Perunggu AiMO 2026 Vietnam</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-stone-700 dark:text-stone-300">✦ Pidato 3 Bahasa</span>
+            </div>
+
+            <div class="reveal-text reveal-delay-4 flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1">
+              <button type="button" data-goto="sambutan" class="btn-tactile min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-emeraldDeep hover:bg-emeraldMid text-white shadow-md">
+                <span>Jelajahi Profil</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+              <button id="btn-scroll-down" type="button" class="btn-tactile min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold border border-stone-300 dark:border-stone-700 bg-white dark:bg-stone-900 hover:border-ochre">
+                <span>Tombol Turun</span>
+                <i data-lucide="arrow-down" class="w-4 h-4 text-ochre"></i>
+              </button>
+              <button id="btn-random-fact" type="button" class="btn-tactile min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold border border-ochre/50 bg-ochre/10 hover:bg-ochre/20 text-emeraldDeep dark:text-amber-200">
+                <i data-lucide="sparkles" class="w-4 h-4 text-ochre"></i>
+                <span>Fakta Acak</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Architectural Hero Showcase Card -->
+          <div class="lg:col-span-5">
+            <div class="tilt-card editorial-frame rounded-2xl sm:rounded-3xl border border-stone-200/90 dark:border-stone-800 bg-white dark:bg-stone-900 p-4 sm:p-5 space-y-3.5">
+              <div class="flex items-center justify-between gap-2 pb-2 border-b border-stone-100 dark:border-stone-800">
+                <img src="https://sekolahhidayatullahmimika.sch.id/wp-content/uploads/2024/10/logo-sekolahhidayatullahmimika-br.png" alt="Banner Resmi Sekolah Integral Hidayatullah Timika" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" class="h-8 sm:h-10 w-auto object-contain rounded bg-white px-1" />
+                <div class="hidden font-display font-bold text-sm text-emeraldDeep dark:text-emerald-300">Hidayatullah Timika</div>
+                <button id="btn-hero-next-photo" type="button" class="btn-tactile min-h-[34px] inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-mono font-semibold bg-stone-100 dark:bg-stone-800 hover:bg-ochre hover:text-white transition-colors">
+                  <i data-lucide="refresh-cw" class="w-3 h-3"></i>
+                  <span>Ganti Foto</span>
+                </button>
+              </div>
+
+              <div class="rounded-xl sm:rounded-2xl overflow-hidden border border-stone-200 dark:border-stone-700 aspect-[16/10] bg-stone-100 dark:bg-stone-800 relative group">
+                <img id="hero-showcase-img" src="https://media.fajarpapua.com/wp-content/uploads/2021/08/HUT-RI-Ke-76-Pesantren-Hidayatullah-Timika.jpg" alt="Gedung Sekolah Integral Hidayatullah Timika" onerror="this.style.display='none';" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-3 text-white">
+                  <div id="hero-showcase-title" class="text-xs font-bold leading-snug">Gedung Utama Kompleks Hidayatullah Timika</div>
+                  <div id="hero-showcase-source" class="font-mono text-[10px] text-amber-300">Jl. Poros Mapurujaya KM 09 · Wania, Mimika</div>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between text-[11px] font-mono text-stone-500 dark:text-stone-400">
+                <span class="truncate">Logo: sekolahhidayatullahmimika.sch.id</span>
+                <span class="font-bold text-emeraldDeep dark:text-emerald-400 shrink-0">5 Satuan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Stat Bento -->
+        <div id="beranda-ringkasan" class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 pt-1">
+          <button type="button" data-goto="satuan" class="tilt-card btn-tactile text-left rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-4 sm:p-5 hover:border-ochre editorial-frame group">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] sm:text-[11px] text-stone-500 dark:text-stone-400 uppercase">Satuan Terpadu</span>
+              <i data-lucide="layers" class="w-4 h-4 text-ochre"></i>
+            </div>
+            <div class="mt-1.5 font-display text-2xl sm:text-3xl font-extrabold text-emeraldDeep dark:text-white"><span class="stat-num" data-target="5">5</span> Unit</div>
+            <div class="mt-0.5 text-xs text-stone-600 dark:text-stone-400">PAUD, TK, SD, SMP, SMA</div>
+          </button>
+
+          <button type="button" data-goto="satuan" class="tilt-card btn-tactile text-left rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-4 sm:p-5 hover:border-ochre editorial-frame group">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] sm:text-[11px] text-stone-500 dark:text-stone-400 uppercase">Siswa SD + SMP</span>
+              <i data-lucide="users" class="w-4 h-4 text-ochre"></i>
+            </div>
+            <div class="mt-1.5 font-display text-2xl sm:text-3xl font-extrabold text-emeraldDeep dark:text-white"><span class="stat-num" data-target="346">346</span>+</div>
+            <div class="mt-0.5 text-xs text-stone-600 dark:text-stone-400">SD 225 + SMP 121 (2026)</div>
+          </button>
+
+          <button type="button" data-goto="keunggulan" class="tilt-card btn-tactile text-left rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-4 sm:p-5 hover:border-ochre editorial-frame group">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] sm:text-[11px] text-stone-500 dark:text-stone-400 uppercase">Tahfidz Syahadah</span>
+              <i data-lucide="book-open" class="w-4 h-4 text-ochre"></i>
+            </div>
+            <div class="mt-1.5 font-display text-2xl sm:text-3xl font-extrabold text-emeraldDeep dark:text-white"><span class="stat-num" data-target="10">10</span> Juz</div>
+            <div class="mt-0.5 text-xs text-stone-600 dark:text-stone-400">Plus pidato 3 bahasa</div>
+          </button>
+
+          <button type="button" data-goto="prestasi" class="tilt-card btn-tactile text-left rounded-2xl border border-ochre/40 bg-gradient-to-br from-emeraldDeep to-emeraldMid text-white p-4 sm:p-5 hover:brightness-110 editorial-frame group">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] sm:text-[11px] text-amber-200 uppercase">Peserta AiMO 2026</span>
+              <i data-lucide="trophy" class="w-4 h-4 text-amber-300"></i>
+            </div>
+            <div class="mt-1.5 font-display text-2xl sm:text-3xl font-extrabold text-amber-300">±<span class="stat-num" data-target="3000">3000</span></div>
+            <div class="mt-0.5 text-xs text-emerald-100">24 negara · Medali Perunggu</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 02: SAMBUTAN, KEPALA SEKOLAH & TESTIMONI -->
+    <section data-page="sambutan" class="page-view hidden py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
+          <div class="lg:col-span-4 space-y-4">
+            <span class="reveal-text inline-block px-3 py-1 rounded-full font-mono text-[11px] font-bold uppercase tracking-wider bg-amber-100 dark:bg-amber-900/40 text-amber-900 dark:text-amber-200">Halaman 02 / 10 · Draf Sambutan</span>
+            <h2 class="reveal-text reveal-delay-1 font-display text-2xl sm:text-4xl font-bold text-emeraldDeep dark:text-white leading-tight">Sambutan Kepala Sekolah</h2>
+
+            <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-4 sm:p-5 space-y-2.5 text-xs editorial-frame">
+              <div class="flex items-center justify-between border-b border-stone-100 dark:border-stone-800 pb-2">
+                <span class="font-mono font-bold text-ochre uppercase">Pimpinan Satuan (2024–2026)</span>
+                <i data-lucide="award" class="w-4 h-4 text-ochre"></i>
+              </div>
+              <div class="space-y-2 text-stone-700 dark:text-stone-300">
+                <div><strong class="text-emeraldDeep dark:text-emerald-300">Ketua Yayasan:</strong> Akbar Ridloy, S.Pd.I</div>
+                <div><strong class="text-emeraldDeep dark:text-emerald-300">Kepala SMA (2025):</strong> Idham Kalid, S.Pd.I</div>
+                <div><strong class="text-emeraldDeep dark:text-emerald-300">Kepala SD (2021–2025):</strong> Ust. Abdul Syakir, S.Pd.I</div>
+                <div class="text-stone-500 dark:text-stone-400"><strong>Kepala TK I / PAUD II / SMP / SD (2026):</strong> data belum tersedia</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8">
+            <div class="rounded-2xl sm:rounded-3xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 sm:p-9 editorial-frame relative overflow-hidden">
+              <blockquote class="reveal-text reveal-delay-2 font-script italic text-lg sm:text-2xl text-stone-800 dark:text-stone-200 leading-relaxed space-y-4 border-l-4 border-ochre pl-4 sm:pl-6">
+                <p>
+                  “Assalamu'alaikum warahmatullahi wabarakatuh. Dari Papua Tengah, kami meyakini jarak geografis tidak pernah membatasi kualitas pendidikan. Di bawah Yayasan Pondok Pesantren Hidayatullah Mimika (AG0471), kami menyatukan pembinaan adab Islami, hafalan Al-Qur'an bersyahadah hingga 10 juz, dan kecakapan tiga bahasa.”
+                </p>
+                <p class="detail-long">
+                  “Capaian medali perunggu siswa SMP kami pada Asia International Mathematical Olympiad (AiMO) 2026 di Vietnam membuktikan bahwa putra-putri Timika mampu berdiri sejajar bersama ribuan pelajar dari 24 negara.”
+                </p>
+                <footer class="pt-2 font-sans not-italic text-xs font-bold uppercase tracking-wider text-emeraldDeep dark:text-emerald-300">
+                  — Pimpinan &amp; Kepala Sekolah, Hidayatullah Timika (Draf 2026)
+                </footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+
+        <div id="testimoni" class="pt-6 border-t border-stone-200 dark:border-stone-800 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-emeraldDeep dark:text-white">Harapan &amp; Testimoni Orang Tua (Draf)</h3>
+            <span class="font-mono text-xs text-stone-500">2024–2026</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+            <figure class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 sm:p-6 space-y-3 editorial-frame">
+              <blockquote class="font-script italic text-base sm:text-xl text-stone-800 dark:text-stone-200">
+                “Kami memilih Sekolah Integral Al Amin karena ingin anak kami di Timika tumbuh dengan hafalan Al-Qur'an yang terjaga sekaligus berani berpidato dalam bahasa Arab dan Inggris.”
+              </blockquote>
+              <figcaption class="font-mono text-xs text-emeraldDeep dark:text-emerald-300 font-semibold">[Draf Wali Murid SD Integral Al Amin]</figcaption>
+            </figure>
+            <figure class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 sm:p-6 space-y-3 editorial-frame">
+              <blockquote class="font-script italic text-base sm:text-xl text-stone-800 dark:text-stone-200">
+                “Pembinaan olimpiade dua kali seminggu membuktikan sekolah di Papua Tengah pun serius mengantar siswa ke ajang internasional seperti AiMO 2026.”
+              </blockquote>
+              <figcaption class="font-mono text-xs text-emeraldDeep dark:text-emerald-300 font-semibold">[Draf Wali Murid SMP Integral Hidayatullah]</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 03: VISI & MISI -->
+    <section data-page="visi-misi" class="page-view hidden py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-6 sm:space-y-8">
+        <div class="space-y-2">
+          <span class="reveal-text font-mono text-xs font-bold uppercase tracking-widest text-ochre">Halaman 03 / 10 · Arah Pendidikan 2024–2026</span>
+          <h2 class="reveal-text reveal-delay-1 font-display text-2xl sm:text-4xl font-bold text-emeraldDeep dark:text-white">Visi &amp; Misi</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6">
+          <div class="lg:col-span-5 rounded-2xl sm:rounded-3xl bg-gradient-to-br from-emeraldDeep via-emeraldDeep to-emeraldMid text-white p-6 sm:p-9 flex flex-col justify-between space-y-6 editorial-frame">
+            <div class="space-y-3">
+              <div class="inline-block px-3 py-1 rounded-full font-mono text-[11px] uppercase tracking-widest bg-ochre/20 text-amber-200 border border-ochre/40">Visi (2024–2026)</div>
+              <p class="font-display text-xl sm:text-3xl leading-relaxed text-stone-50">
+                “Mewujudkan generasi Qur'ani dari Papua Tengah yang berakhlak mulia, cakap berbahasa global, dan unggul hingga tingkat internasional.”
+              </p>
+            </div>
+            <div class="font-crest text-xs text-amber-200/90 border-t border-emerald-700/60 pt-4 tracking-widest uppercase">
+              Excellent with Integral Character · Timika
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 rounded-2xl sm:rounded-3xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 sm:p-8 space-y-4 editorial-frame">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-emeraldDeep dark:text-emerald-300">4 Pilar Misi Terintegrasi</div>
+            <ol class="space-y-3 text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
+              <li class="p-3.5 rounded-2xl bg-ivory dark:bg-stone-950 border border-stone-200/80 dark:border-stone-800 flex gap-3 items-start">
+                <span class="font-mono text-xs font-bold text-white bg-emeraldDeep px-2.5 py-1 rounded-lg shrink-0">01</span>
+                <span>Menyelenggarakan pendidikan integral berjenjang (PAUD, TK, SD, SMP, SMA) dengan program tahfidz bersyahadah hingga 10 juz (2024–2026).</span>
+              </li>
+              <li class="p-3.5 rounded-2xl bg-ivory dark:bg-stone-950 border border-stone-200/80 dark:border-stone-800 flex gap-3 items-start">
+                <span class="font-mono text-xs font-bold text-white bg-ochre px-2.5 py-1 rounded-lg shrink-0">02</span>
+                <span>Melatih kecakapan komunikasi global melalui ujian praktik pidato tiga bahasa: Arab, Inggris, dan Indonesia (2024–2026).</span>
+              </li>
+              <li class="p-3.5 rounded-2xl bg-ivory dark:bg-stone-950 border border-stone-200/80 dark:border-stone-800 flex gap-3 items-start">
+                <span class="font-mono text-xs font-bold text-white bg-emeraldMid px-2.5 py-1 rounded-lg shrink-0">03</span>
+                <span>Membina prestasi sains melalui kelas olimpiade dua kali sepekan hingga level internasional (2026).</span>
+              </li>
+              <li class="p-3.5 rounded-2xl bg-ivory dark:bg-stone-950 border border-stone-200/80 dark:border-stone-800 flex gap-3 items-start">
+                <span class="font-mono text-xs font-bold text-white bg-emeraldDeep px-2.5 py-1 rounded-lg shrink-0">04</span>
+                <span>Menumbuhkan kepedulian sosial melalui kegiatan “Ceria Membayar Zakat” bersama LAZNAS BMH (2024–2026).</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 04: KEUNGGULAN INTI -->
+    <section data-page="keunggulan" class="page-view hidden py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-6 sm:space-y-8">
+        <div class="space-y-2">
+          <span class="reveal-text font-mono text-xs font-bold uppercase tracking-widest text-ochre">Halaman 04 / 10 · Pilar Pembinaan 2024–2026</span>
+          <h2 class="reveal-text reveal-delay-1 font-display text-2xl sm:text-4xl font-bold text-emeraldDeep dark:text-white">3 Keunggulan Inti</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+          <article class="tilt-card reveal-text reveal-delay-1 rounded-2xl sm:rounded-3xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-6 space-y-4 editorial-frame relative overflow-hidden">
+            <div class="flex items-center justify-between">
+              <span class="w-11 h-11 rounded-2xl bg-emeraldDeep text-white flex items-center justify-center"><i data-lucide="book-open" class="w-5 h-5"></i></span>
+              <span class="font-mono text-xs px-2.5 py-1 rounded-full bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300">2024–2026</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-emeraldDeep dark:text-white">Tahfidz Al-Qur'an Bersyahadah</h3>
+            <p class="text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
+              Program hafalan Al-Qur'an terstruktur dengan ujian syahadah resmi hingga <strong>10 juz</strong> sebagai fondasi karakter Qur'ani.
+            </p>
+          </article>
+
+          <article class="tilt-card reveal-text reveal-delay-2 rounded-2xl sm:rounded-3xl border border-ochre/40 bg-white dark:bg-stone-900 p-6 space-y-4 editorial-frame relative overflow-hidden">
+            <div class="flex items-center justify-between">
+              <span class="w-11 h-11 rounded-2xl bg-ochre text-white flex items-center justify-center"><i data-lucide="languages" class="w-5 h-5"></i></span>
+              <span class="font-mono text-xs px-2.5 py-1 rounded-full bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300">2024–2026</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-emeraldDeep dark:text-white">Ujian Praktik Pidato 3 Bahasa</h3>
+            <p class="text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
+              Siswa kelas 6 SD Integral Al Amin mengikuti ujian praktik pidato dalam <strong>bahasa Arab, Inggris, dan Indonesia</strong>.
+            </p>
+          </article>
+
+          <article class="tilt-card reveal-text reveal-delay-3 rounded-2xl sm:rounded-3xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-6 space-y-4 editorial-frame relative overflow-hidden">
+            <div class="flex items-center justify-between">
+              <span class="w-11 h-11 rounded-2xl bg-emeraldMid text-white flex items-center justify-center"><i data-lucide="heart-handshake" class="w-5 h-5"></i></span>
+              <span class="font-mono text-xs px-2.5 py-1 rounded-full bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300">2024–2026</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-emeraldDeep dark:text-white">Ceria Membayar Zakat</h3>
+            <p class="text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
+              Edukasi zakat sejak dini bersama <strong>LAZNAS BMH</strong> (tercatat rutin Ramadhan, termasuk 17 Maret 2025 di TK Al-Amin Timika).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 05: SATUAN PENDIDIKAN -->
+    <section data-page="satuan" class="page-view hidden py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-6 sm:space-y-8">
+        <div class="space-y-2">
+          <span class="reveal-text font-mono text-xs font-bold uppercase tracking-widest text-ochre">Halaman 05 / 10 · Data Kemendikdasmen 2024–2026</span>
+          <h2 class="reveal-text reveal-delay-1 font-display text-2xl sm:text-4xl font-bold text-emeraldDeep dark:text-white">5 Satuan Pendidikan Terpadu</h2>
+        </div>
+
+        <div id="unit-tabs" class="flex gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist">
+          <button type="button" data-unit="sd" class="unit-tab btn-tactile shrink-0 px-4 py-2.5 rounded-xl text-xs font-bold bg-emeraldDeep text-white">SD Integral Al Amin</button>
+          <button type="button" data-unit="smp" class="unit-tab btn-tactile shrink-0 px-4 py-2.5 rounded-xl text-xs font-bold bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700">SMP Integral Hidayatullah</button>
+          <button type="button" data-unit="sma" class="unit-tab btn-tactile shrink-0 px-4 py-2.5 rounded-xl text-xs font-bold bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700">SMAS Integral Hidayatullah</button>
+          <button type="button" data-unit="tk1" class="unit-tab btn-tactile shrink-0 px-4 py-2.5 rounded-xl text-xs font-bold bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700">TK Integral Al-Amiin I</button>
+          <button type="button" data-unit="paud2" class="unit-tab btn-tactile shrink-0 px-4 py-2.5 rounded-xl text-xs font-bold bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700">PAUD Integral Al-Amin II</button>
+        </div>
+
+        <div id="unit-detail-card" class="rounded-2xl sm:rounded-3xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 sm:p-8 editorial-frame"></div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 06: PERKEMBANGAN SEKOLAH DARI TAHUN KE TAHUN -->
+    <section data-page="perkembangan" class="page-view hidden py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-6 sm:space-y-8">
+        <div class="space-y-2">
+          <span class="reveal-text font-mono text-xs font-bold uppercase tracking-widest text-ochre">Halaman 06 / 10 · Lini Masa Terverifikasi</span>
+          <h2 class="reveal-text reveal-delay-1 font-display text-2xl sm:text-4xl font-bold text-emeraldDeep dark:text-white">Perkembangan Sekolah dari Tahun ke Tahun</h2>
+          <p class="detail-long text-sm text-stone-600 dark:text-stone-400 max-w-2xl">
+            Jejak perkembangan satuan pendidikan Hidayatullah Timika sesuai batasan sumber (rintisan yayasan &amp; capaian terverifikasi 2024–2026).
+          </p>
+        </div>
+
+        <div class="space-y-4 border-l-2 border-ochre/70 pl-5 sm:pl-7 relative">
+          <article class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 space-y-1.5 editorial-frame relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-3.5 h-3.5 rounded-full bg-ochre border-4 border-ivory dark:border-obsidian"></span>
+            <div class="font-mono text-xs font-bold text-ochre">2005–2015 · Sejarah Rintisan Berjenjang</div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-emeraldDeep dark:text-white">Pembentukan Kompleks Pendidikan Terpadu</h3>
+            <p class="text-sm text-stone-700 dark:text-stone-300">Rintisan SD dimulai sejak 2005, disusul SMP pada 2012, dan rintisan SMA pada 2015 di bawah Yayasan Pondok Pesantren Hidayatullah Mimika (SK pendirian spesifik 2013–2014: data belum tersedia).</p>
+          </article>
+
+          <article class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 space-y-1.5 editorial-frame relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-3.5 h-3.5 rounded-full bg-ochre border-4 border-ivory dark:border-obsidian"></span>
+            <div class="font-mono text-xs font-bold text-ochre">2024 · Akreditasi SMA, OSN-P &amp; Transformasi Digital</div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-emeraldDeep dark:text-white">Penguatan Mutu Kurikulum Merdeka</h3>
+            <p class="text-sm text-stone-700 dark:text-stone-300">SMAS Integral Hidayatullah meraih Akreditasi C (SK 104/BAN-PDM/SK/2024 berlaku s.d. 2029); SMP lolos OSN-P Papua Tengah 2024; peluncuran laman fasilitas &amp; eksperimen lab sains (Juni–Oktober 2024).</p>
+          </article>
+
+          <article class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 space-y-1.5 editorial-frame relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-3.5 h-3.5 rounded-full bg-ochre border-4 border-ivory dark:border-obsidian"></span>
+            <div class="font-mono text-xs font-bold text-ochre">2025 · P5, Canva, Cerdas Cermat &amp; Olimpiade Internasional</div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-emeraldDeep dark:text-white">Ekspansi Karya &amp; Kompetisi Nasional-Global</h3>
+            <p class="text-sm text-stone-700 dark:text-stone-300">Gelar Karya P5 SMA (Maret 2025), Ceria Membayar Zakat TK bersama BMH (Maret 2025), 3 siswa lomba matematika di Jepang (Juni 2025), Finalis Cerdas Cermat Sadar Hukum Mimika (Agustus 2025), pelatihan Canva STKIP Hermon (September 2025), dan Silver AIMO Indonesia Qualifier.</p>
+          </article>
+
+          <article class="tilt-card rounded-2xl border-2 border-emeraldDeep dark:border-emerald-500/60 bg-emeraldDeep/5 dark:bg-emerald-950/35 p-5 space-y-1.5 editorial-frame relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-3.5 h-3.5 rounded-full bg-emeraldDeep dark:bg-emerald-400 border-4 border-ivory dark:border-obsidian"></span>
+            <div class="font-mono text-xs font-bold text-emeraldDeep dark:text-emerald-300">2026 · Medali Perunggu AiMO Vietnam &amp; Pembaruan Kemendikdasmen</div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-emeraldDeep dark:text-white">Tembus Panggung Dunia dari Papua Tengah</h3>
+            <p class="text-sm text-stone-700 dark:text-stone-300">Muhammad Harun Gani Wahid (Kelas IX SMP) meraih Medali Perunggu AiMO 2026 di Vietnam (±3.000 peserta, 24 negara); data Kemendikdasmen 2026/2027 mencatat 121 siswa SMP &amp; 19 siswa TK I; SD menjaga Akreditasi A s.d. 2026; kerja sama beasiswa SMA–STT STIKMA Malang (April 2026).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 07: FASILITAS & GALERI FOTO -->
+    <section data-page="galeri" class="page-view hidden py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-6 sm:space-y-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div class="space-y-2">
+            <span class="reveal-text font-mono text-xs font-bold uppercase tracking-widest text-ochre">Halaman 07 / 10 · Sarana &amp; Dokumentasi</span>
+            <h2 class="reveal-text reveal-delay-1 font-display text-2xl sm:text-4xl font-bold text-emeraldDeep dark:text-white">Fasilitas &amp; Galeri Foto</h2>
+          </div>
+          <button id="btn-shuffle-gallery" type="button" class="btn-tactile min-h-[40px] self-start inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold border border-stone-300 dark:border-stone-700 bg-white dark:bg-stone-900 hover:border-ochre">
+            <i data-lucide="shuffle" class="w-3.5 h-3.5 text-ochre"></i>
+            <span>Acak Foto</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+          <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 space-y-1.5 editorial-frame">
+            <div class="font-mono text-xs font-bold text-ochre">SMP (2026/2027 Gasal)</div>
+            <div class="font-bold text-emeraldDeep dark:text-white">9 Ruang Kelas &amp; 1 Lab</div>
+            <p class="text-xs text-stone-600 dark:text-stone-400">Luas tanah 40.000 m², internet dedicated, listrik PLN 11.000 VA.</p>
+          </div>
+          <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 space-y-1.5 editorial-frame">
+            <div class="font-mono text-xs font-bold text-ochre">TK I (2026/2027 Gasal)</div>
+            <div class="font-bold text-emeraldDeep dark:text-white">2 Ruang Kelas · 575 m²</div>
+            <p class="text-xs text-stone-600 dark:text-stone-400">Kurikulum PAUD Merdeka, broadband, listrik PLN 1.300 VA.</p>
+          </div>
+          <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 space-y-1.5 editorial-frame">
+            <div class="font-mono text-xs font-bold text-ochre">Unit Lainnya</div>
+            <div class="font-bold text-emeraldDeep dark:text-white">Lab Komputer (Situs 2024)</div>
+            <p class="text-xs text-stone-600 dark:text-stone-400">Rincian ruang SD, SMA, dan PAUD II: data belum tersedia.</p>
+          </div>
+        </div>
+
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"></div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 08: PRESTASI AIMO 2026 + MINI KUIS -->
+    <section data-page="prestasi" class="page-view hidden py-8 sm:py-12 bg-gradient-to-br from-emeraldDeep via-[#092B1F] to-emeraldMid text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-8 sm:space-y-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-5">
+            <div class="reveal-text inline-flex items-center gap-2 px-3 py-1 rounded-full font-mono text-xs font-semibold bg-ochre/20 text-amber-200 border border-ochre/40">
+              <i data-lucide="trophy" class="w-3.5 h-3.5"></i>
+              <span>Halaman 08 / 10 · Prestasi Internasional 2026</span>
+            </div>
+            <h2 class="reveal-text reveal-delay-1 font-display text-3xl sm:text-5xl font-extrabold leading-tight">
+              Medali Perunggu AiMO 2026 di Vietnam
+            </h2>
+            <p class="reveal-text reveal-delay-2 text-sm sm:text-base text-emerald-100/90 leading-relaxed">
+              <strong>Muhammad Harun Gani Wahid</strong> (kelas IX SMP Integral Hidayatullah Timika) meraih <strong>Medali Perunggu</strong> pada <strong>Asia International Mathematical Olympiad (AiMO) 2026</strong> di Vietnam, bersaing dengan <strong>±3.000 peserta dari 24 negara</strong> dengan pembinaan olimpiade <strong>2x seminggu</strong>.
+            </p>
+            <div class="grid grid-cols-3 gap-2.5 sm:gap-3 pt-1">
+              <div class="rounded-2xl bg-white/10 border border-white/15 p-3 text-center">
+                <div class="font-display text-xl sm:text-2xl font-bold text-amber-300">±3.000</div>
+                <div class="font-mono text-[10px] text-emerald-100 uppercase">Peserta</div>
+              </div>
+              <div class="rounded-2xl bg-white/10 border border-white/15 p-3 text-center">
+                <div class="font-display text-xl sm:text-2xl font-bold text-amber-300">24</div>
+                <div class="font-mono text-[10px] text-emerald-100 uppercase">Negara</div>
+              </div>
+              <div class="rounded-2xl bg-white/10 border border-white/15 p-3 text-center">
+                <div class="font-display text-xl sm:text-2xl font-bold text-amber-300">2x/Mgg</div>
+                <div class="font-mono text-[10px] text-emerald-100 uppercase">Pembinaan</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="tilt-card rounded-2xl sm:rounded-3xl overflow-hidden border border-white/20 bg-emeraldMid shadow-2xl">
+              <div class="aspect-[4/3] overflow-hidden bg-emeraldDeep">
+                <img src="https://fajarpapua.com/_next/image/?url=https%3A%2F%2Fmedia.fajarpapua.com%2Ftelegram%2F5867d8b3-a109-4ece-9333-3b99754d4027.webp&w=1920&q=70" alt="Penyambutan peraih medali perunggu AiMO 2026" onerror="this.style.display='none';" class="w-full h-full object-cover" />
+              </div>
+              <div class="p-3.5 font-mono text-xs text-emerald-100 flex items-center justify-between">
+                <span>Sumber: Fajar Papua (2026)</span>
+                <span class="font-bold text-amber-300">Medali Perunggu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Mini Quiz -->
+        <div class="rounded-2xl sm:rounded-3xl bg-white/10 border border-white/15 p-5 sm:p-7 space-y-4 backdrop-blur-md">
+          <div class="flex items-center justify-between gap-2">
+            <div class="font-mono text-xs uppercase tracking-wider text-amber-300 font-bold">Kuis Cepat: Fakta Al Amin 2024–2026</div>
+            <div id="quiz-score" class="font-mono text-xs px-3 py-1 rounded-full bg-black/30 text-emerald-200">Skor: 0 / 3</div>
+          </div>
+          <div id="quiz-container" class="space-y-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 09: BAKAT & KARYA -->
+    <section data-page="bakat-karya" class="page-view hidden py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-6 sm:space-y-8">
+        <div class="space-y-2">
+          <span class="reveal-text font-mono text-xs font-bold uppercase tracking-widest text-ochre">Halaman 09 / 10 · Pengembangan Potensi 2024–2026</span>
+          <h2 class="reveal-text reveal-delay-1 font-display text-2xl sm:text-4xl font-bold text-emeraldDeep dark:text-white">Bakat &amp; Karya Siswa</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+          <article class="tilt-card rounded-2xl sm:rounded-3xl overflow-hidden border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 flex flex-col editorial-frame">
+            <div class="aspect-[16/10] bg-stone-100 dark:bg-stone-800 overflow-hidden">
+              <img src="https://cartenznews.com/wp-content/uploads/2025/03/IMG-20250317-WA0052-2.jpg" alt="Gelar Karya P5 SMA Integral Hidayatullah Timika 2025" onerror="this.style.display='none';" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-5 sm:p-6 space-y-2">
+              <div class="font-mono text-[11px] font-bold text-ochre uppercase">17 Maret 2025 · SMA Integral Hidayatullah</div>
+              <h3 class="font-display text-lg sm:text-xl font-bold text-emeraldDeep dark:text-white">Gelar Karya P5: “Bangunlah Jiwa dan Raganya”</h3>
+              <p class="text-sm text-stone-700 dark:text-stone-300">Presentasi karya poster dan solusi kreatif siswa (Kepala SMA: Idham Kalid, S.Pd.I · Cartenz News, 2025).</p>
+            </div>
+          </article>
+
+          <article class="tilt-card rounded-2xl sm:rounded-3xl overflow-hidden border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 flex flex-col editorial-frame">
+            <div class="aspect-[16/10] bg-stone-100 dark:bg-stone-800 overflow-hidden">
+              <img src="https://jurnalpapua.id/wp-content/uploads/2025/10/IMG-20251001-WA00831-750x563.jpg" alt="Pelatihan Canva SMA Integral Hidayatullah Timika 2025" onerror="this.style.display='none';" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-5 sm:p-6 space-y-2">
+              <div class="font-mono text-[11px] font-bold text-ochre uppercase">26 September 2025 · STKIP Hermon</div>
+              <h3 class="font-display text-lg sm:text-xl font-bold text-emeraldDeep dark:text-white">Pelatihan Keterampilan Digital &amp; Desain Canva</h3>
+              <p class="text-sm text-stone-700 dark:text-stone-300">Pendampingan literasi digital dan desain visual oleh dosen STKIP Hermon Timika (Jurnal Papua, 2025).</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-4 sm:p-5 space-y-1.5 editorial-frame">
+            <div class="font-mono text-[11px] font-bold text-emeraldDeep dark:text-emerald-400">Seni (Apr 2026)</div>
+            <h4 class="font-bold text-sm">Workshop Lukisan &amp; Kerajinan</h4>
+          </div>
+          <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-4 sm:p-5 space-y-1.5 editorial-frame">
+            <div class="font-mono text-[11px] font-bold text-emeraldDeep dark:text-emerald-400">Sains (2024)</div>
+            <h4 class="font-bold text-sm">OSN-P Papua Tengah &amp; Lab</h4>
+          </div>
+          <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-4 sm:p-5 space-y-1.5 editorial-frame">
+            <div class="font-mono text-[11px] font-bold text-emeraldDeep dark:text-emerald-400">Matematika (2025)</div>
+            <h4 class="font-bold text-sm">3 Siswa Lomba di Jepang</h4>
+          </div>
+          <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-4 sm:p-5 space-y-1.5 editorial-frame">
+            <div class="font-mono text-[11px] font-bold text-emeraldDeep dark:text-emerald-400">Hukum (Agu 2025)</div>
+            <h4 class="font-bold text-sm">5 Besar Cerdas Cermat Mimika</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 10: KONTAK & PPDB + KREDIT AKHIR SANGAT TERLIHAT -->
+    <section data-page="kontak" class="page-view hidden py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-6 sm:space-y-8">
+        <div class="space-y-2">
+          <span class="reveal-text font-mono text-xs font-bold uppercase tracking-widest text-ochre">Halaman 10 / 10 · Kontak Resmi 2024–2026</span>
+          <h2 class="reveal-text reveal-delay-1 font-display text-2xl sm:text-4xl font-bold text-emeraldDeep dark:text-white">Kontak Unit &amp; Status PPDB</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 space-y-3 editorial-frame">
+            <h3 class="font-display font-bold text-emeraldDeep dark:text-white">TK Integral Al-Amiin I</h3>
+            <div class="space-y-1 text-xs font-mono text-stone-700 dark:text-stone-300">
+              <div>08114990035</div>
+              <div class="truncate">tkintegralalamiin1hidayatullah@yahoo.co.id</div>
+            </div>
+            <button type="button" data-copy="08114990035" class="copy-btn btn-tactile min-h-[40px] w-full py-2 rounded-xl text-xs font-semibold border border-stone-300 dark:border-stone-700 hover:border-ochre">Salin Nomor TK</button>
+          </div>
+
+          <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 space-y-3 editorial-frame">
+            <h3 class="font-display font-bold text-emeraldDeep dark:text-white">SD Integral Al Amin</h3>
+            <div class="space-y-1 text-xs font-mono text-stone-700 dark:text-stone-300">
+              <div class="truncate">sdintegraltimika@gmail.com</div>
+              <div><a href="https://hidayatullahtimika.com" target="_blank" rel="noopener noreferrer" class="underline hover:text-ochre">hidayatullahtimika.com</a></div>
+            </div>
+            <button type="button" data-copy="sdintegraltimika@gmail.com" class="copy-btn btn-tactile min-h-[40px] w-full py-2 rounded-xl text-xs font-semibold border border-stone-300 dark:border-stone-700 hover:border-ochre">Salin Email SD</button>
+          </div>
+
+          <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 space-y-3 editorial-frame">
+            <h3 class="font-display font-bold text-emeraldDeep dark:text-white">SMP Integral Hidayatullah</h3>
+            <div class="space-y-1 text-xs font-mono text-stone-700 dark:text-stone-300">
+              <div>082248094940</div>
+              <div class="truncate">smphidayatullahl.timika@gmail.com</div>
+            </div>
+            <button type="button" data-copy="082248094940" class="copy-btn btn-tactile min-h-[40px] w-full py-2 rounded-xl text-xs font-semibold border border-stone-300 dark:border-stone-700 hover:border-ochre">Salin Nomor SMP</button>
+          </div>
+
+          <div class="tilt-card rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 space-y-3 editorial-frame">
+            <h3 class="font-display font-bold text-emeraldDeep dark:text-white">SMAS Integral Hidayatullah</h3>
+            <div class="space-y-1 text-xs font-mono text-stone-700 dark:text-stone-300">
+              <div>081232418157</div>
+              <div class="truncate">smahidayatullahmimika@gmail.com</div>
+            </div>
+            <button type="button" data-copy="081232418157" class="copy-btn btn-tactile min-h-[40px] w-full py-2 rounded-xl text-xs font-semibold border border-stone-300 dark:border-stone-700 hover:border-ochre">Salin Nomor SMA</button>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-amber-300/70 dark:border-amber-700/60 bg-amber-50/80 dark:bg-amber-950/30 p-5 sm:p-6">
+          <div class="font-bold text-sm text-amber-950 dark:text-amber-200">Status Biaya Pendidikan &amp; PPDB (2024–2026)</div>
+          <p class="mt-1 text-sm text-amber-950/90 dark:text-amber-100/90">
+            <strong>Rincian biaya pendidikan (2024–2026):</strong> data belum tersedia. Portal formulir PPDB 2025–2026 tersedia di <a href="https://s.id/PPDBHidayatullah" target="_blank" rel="noopener noreferrer" class="underline font-semibold">s.id/PPDBHidayatullah</a>. Kontak langsung PAUD Integral Al-Amin II: data belum tersedia.
+          </p>
+        </div>
+
+        <!-- Teks Sangat Terlihat di Halaman Akhir -->
+        <div class="rounded-2xl sm:rounded-3xl border-2 border-ochre bg-gradient-to-r from-emeraldDeep via-emeraldMid to-emeraldDeep text-white p-6 sm:p-10 text-center shadow-2xl space-y-2.5">
+          <div class="inline-block px-4 py-1 rounded-full font-mono text-[11px] font-bold uppercase tracking-widest bg-ochre text-white">
+            Kredit Halaman Akhir
+          </div>
+          <div class="font-display text-2xl sm:text-5xl font-extrabold tracking-tight text-white break-words">
+            dari:Muhammad kaisar asyam
+          </div>
+          <div class="font-mono text-xs text-amber-200 tracking-widest uppercase">
+            Sekolah Integral Al Amin Hidayatullah Timika · 2024–2026
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sequential Page Navigation (Sticky Bottom on Mobile, Clean Footer Bar on Desktop) -->
+  <div class="fixed bottom-0 inset-x-0 sm:static z-30 border-t border-stone-200 dark:border-stone-800 bg-white/95 dark:bg-stone-950/95 backdrop-blur-md py-2.5 sm:py-4">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 flex items-center justify-between gap-2 sm:gap-4">
+      <button id="btn-prev-page" type="button" class="btn-tactile min-h-[40px] inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-stone-300 dark:border-stone-700 bg-ivory dark:bg-stone-900 hover:border-ochre">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+        <span id="prev-page-label" class="max-w-[85px] sm:max-w-none truncate">Sebelumnya</span>
+      </button>
+      <div class="flex items-center gap-2 sm:gap-3">
+        <div id="page-indicator" class="font-mono text-[11px] sm:text-xs text-stone-600 dark:text-stone-400">1 / 10</div>
+        <button id="btn-autoplay" type="button" class="btn-tactile hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-[11px] font-mono font-semibold border border-stone-300 dark:border-stone-700 hover:border-ochre">
+          <i id="icon-auto-play" data-lucide="play" class="w-3 h-3 text-ochre"></i>
+          <i id="icon-auto-pause" data-lucide="pause" class="w-3 h-3 hidden text-rose-500"></i>
+          <span id="autoplay-label">Auto</span>
+        </button>
+      </div>
+      <button id="btn-next-page" type="button" class="btn-tactile min-h-[40px] inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emeraldDeep hover:bg-emeraldMid text-white shadow-sm">
+        <span id="next-page-label" class="max-w-[85px] sm:max-w-none truncate">Berikutnya</span>
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div id="search-modal" class="hidden fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-20 p-4 bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <div class="w-full max-w-lg rounded-2xl sm:rounded-3xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5 sm:p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 id="search-title" class="font-display text-base sm:text-lg font-bold text-emeraldDeep dark:text-white">Cari Informasi Sekolah (2024–2026)</h2>
+        <button id="btn-close-search" type="button" aria-label="Tutup pencarian" class="btn-tactile p-2 rounded-lg hover:bg-stone-100 dark:hover:bg-stone-800"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <input id="search-input" type="text" placeholder="Ketik: AiMO, Kepala, NPSN, Akreditasi..." class="w-full px-4 py-2.5 rounded-xl text-sm border border-stone-300 dark:border-stone-700 bg-ivory dark:bg-stone-950 focus:outline-none focus:ring-2 focus:ring-emeraldDeep" />
+      <div id="search-results" class="max-h-64 overflow-y-auto space-y-1.5"></div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+    <div class="w-full max-w-2xl rounded-2xl sm:rounded-3xl overflow-hidden bg-stone-900 border border-stone-700 shadow-2xl">
+      <div class="relative bg-black flex items-center justify-center max-h-[70vh]">
+        <img id="lightbox-img" src="" alt="Foto sekolah diperbesar" class="max-h-[70vh] w-auto object-contain" />
+        <button id="btn-close-lightbox" type="button" aria-label="Tutup foto" class="btn-tactile absolute top-3 right-3 p-2.5 rounded-full bg-black/70 text-white hover:bg-black"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div class="p-4 flex items-center justify-between gap-4 text-xs text-stone-300">
+        <span id="lightbox-caption" class="font-medium"></span>
+        <span id="lightbox-source" class="font-mono text-amber-300 shrink-0"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-16 sm:bottom-6 right-4 left-4 sm:left-auto sm:max-w-sm z-50 px-4 py-2.5 rounded-xl bg-emeraldDeep text-white text-xs font-semibold shadow-xl border border-ochre/40 text-center sm:text-left"></div>
+
+  <script>
+    const PAGES = [
+      { id: 'beranda', label: 'Beranda', anim: 'trans-descend' },
+      { id: 'sambutan', label: 'Sambutan', anim: 'trans-slide' },
+      { id: 'visi-misi', label: 'Visi & Misi', anim: 'trans-zoom' },
+      { id: 'keunggulan', label: 'Keunggulan', anim: 'trans-rise' },
+      { id: 'satuan', label: 'Satuan', anim: 'trans-slide' },
+      { id: 'perkembangan', label: 'Perkembangan', anim: 'trans-descend' },
+      { id: 'galeri', label: 'Galeri', anim: 'trans-zoom' },
+      { id: 'prestasi', label: 'Prestasi', anim: 'trans-rise' },
+      { id: 'bakat-karya', label: 'Bakat & Karya', anim: 'trans-slide' },
+      { id: 'kontak', label: 'Kontak', anim: 'trans-descend' },
+    ];
+
+    let galleryItems = [
+      { src: 'https://hidayatullah.or.id/wp-content/uploads/2021/11/sd-al-amin-hidayatullah-timika.jpeg', title: 'Kegiatan Lapangan SD Integral Al Amin', source: 'Hidayatullah.or.id' },
+      { src: 'https://fajarpapua.com/_next/image/?url=https%3A%2F%2Fmedia.fajarpapua.com%2Ftelegram%2F5867d8b3-a109-4ece-9333-3b99754d4027.webp&w=1920&q=70', title: 'Penyambutan Medali Perunggu AiMO 2026 Vietnam', source: 'Fajar Papua (2026)' },
+      { src: 'https://cartenznews.com/wp-content/uploads/2025/03/IMG-20250317-WA0052-2.jpg', title: 'Gelar Karya P5 SMA Integral Hidayatullah (2025)', source: 'Cartenz News (2025)' },
+      { src: 'https://jurnalpapua.id/wp-content/uploads/2025/10/IMG-20251001-WA00831-750x563.jpg', title: 'Pelatihan Desain Canva SMA (2025)', source: 'Jurnal Papua (2025)' },
+      { src: 'https://media.fajarpapua.com/wp-content/uploads/2021/08/HUT-RI-Ke-76-Pesantren-Hidayatullah-Timika.jpg', title: 'Gedung Utama Kompleks Hidayatullah Timika', source: 'Fajar Papua' },
+      { src: 'https://cdn.s.id/images/b1a902cc-4cf8-4687-9878-6151f3861f5d_980x980.png', title: 'Lambang Pendidikan Integral Berbasis Tauhid', source: 'PPDB Hidayatullah (2025–2026)' },
+    ];
+
+    const QUIZ_DATA = [
+      {
+        q: 'Berapa banyak peserta yang bersaing pada ajang AiMO 2026 di Vietnam?',
+        options: ['±500 peserta', '±3.000 peserta dari 24 negara', '±10.000 peserta'],
+        answer: 1,
+      },
+      {
+        q: 'Hingga berapa juz target syahadah program Tahfidz Al-Qur\'an di Al Amin Timika?',
+        options: ['3 Juz', '5 Juz', '10 Juz'],
+        answer: 2,
+      },
+      {
+        q: 'Siapa nama Kepala SMA Integral Hidayatullah Timika yang tercatat pada Maret 2025?',
+        options: ['Idham Kalid, S.Pd.I', 'Data belum tersedia', 'Muhammad Harun'],
+        answer: 0,
+      },
+    ];
+
+    const SEARCH_INDEX = [
+      { title: 'Perkembangan Sekolah (2005–2026)', desc: 'Lini masa rintisan hingga AiMO 2026 & Kemendikdasmen 2026/2027', page: 'perkembangan' },
+      { title: 'Nama Kepala Sekolah & Pimpinan', desc: 'Idham Kalid (SMA 2025), Abdul Syakir (SD 2021–2025), Akbar Ridloy (Yayasan)', page: 'sambutan' },
+      { title: 'AiMO 2026 — Medali Perunggu di Vietnam', desc: 'Muhammad Harun Gani Wahid (Kelas IX SMP), ±3.000 peserta dari 24 negara', page: 'prestasi' },
+      { title: 'SD Integral Al Amin (NPSN 60302797)', desc: 'Akreditasi A s.d. 2026, 224–225 siswa, 15 PTK, pidato 3 bahasa', page: 'satuan' },
+      { title: 'SMP Integral Hidayatullah (NPSN 60304162)', desc: 'Akreditasi B, 121 siswa, 10 guru, 9 kelas, 1 lab, 40.000 m²', page: 'satuan' },
+      { title: 'SMAS Integral Hidayatullah (NPSN 69812104)', desc: 'Akreditasi C (SK 2024 s.d. 2029), kontak 081232418157', page: 'satuan' },
+      { title: 'TK Integral Al-Amiin I (NPSN 69903400)', desc: 'Akreditasi A, Kurikulum PAUD Merdeka, 19 siswa, 575 m²', page: 'satuan' },
+      { title: 'Bakat & Karya (P5, Canva, Workshop Seni)', desc: 'Gelar Karya P5 2025, Pelatihan Canva 2025, OSN-P 2024, Lomba Jepang 2025', page: 'bakat-karya' },
+      { title: 'Kontak & Status Biaya PPDB', desc: 'Kontak TK, SD, SMP, SMA dan status data biaya belum tersedia', page: 'kontak' },
+    ];
+
+    const UNITS = {
+      sd: {
+        name: 'SD Integral Al Amin',
+        badge: 'Akreditasi A (s.d. 2026)',
+        rows: [
+          { label: 'NPSN', value: '60302797 (2024–2026)' },
+          { label: 'Akreditasi', value: 'A — SK BAN-SM 1347/BAN-SM/SK/2021 (berlaku s.d. 2026)' },
+          { label: 'Siswa & PTK', value: '224–225 siswa · 15 pendidik/tenaga kependidikan (Kemendikdasmen)' },
+          { label: 'Program Khas', value: 'Pidato 3 bahasa kelas 6; tahfidz bersyahadah s.d. 10 juz' },
+          { label: 'Kepala Sekolah', value: 'Ust. Abdul Syakir (2021–2025); data terbaru 2026 belum tersedia' },
+          { label: 'Kontak', value: 'sdintegraltimika@gmail.com · hidayatullahtimika.com' },
+        ],
+      },
+      smp: {
+        name: 'SMP Integral Hidayatullah',
+        badge: 'Akreditasi B (2026/2027)',
+        rows: [
+          { label: 'NPSN', value: '60304162 (Kemendikdasmen 2026/2027 Gasal)' },
+          { label: 'Akreditasi & Kurikulum', value: 'B · Kurikulum SMP Merdeka (Pagi/5 hari)' },
+          { label: 'Guru & Siswa', value: '10 guru · 121 siswa (64 L + 57 P) · 4 rombel' },
+          { label: 'Sarana', value: '9 ruang kelas · 1 lab · 40.000 m² · Dedicated Internet' },
+          { label: 'Kepala Sekolah', value: 'data belum tersedia (2024–2026)' },
+          { label: 'Kontak', value: '082248094940 · smphidayatullahl.timika@gmail.com' },
+        ],
+      },
+      sma: {
+        name: 'SMAS Integral Hidayatullah',
+        badge: 'Akreditasi C (s.d. 2029)',
+        rows: [
+          { label: 'NPSN', value: '69812104 (Kemendikdasmen)' },
+          { label: 'Akreditasi', value: 'C — SK 104/BAN-PDM/SK/2024 (berlaku s.d. 2029)' },
+          { label: 'Kepala Sekolah (2025)', value: 'Idham Kalid, S.Pd.I (Cartenz News, Maret 2025)' },
+          { label: 'Kontak', value: '081232418157 · smahidayatullahmimika@gmail.com' },
+        ],
+      },
+      tk1: {
+        name: 'TK Integral Al-Amiin I',
+        badge: 'Akreditasi A (2026/2027)',
+        rows: [
+          { label: 'NPSN', value: '69903400 (Kemendikdasmen 2026/2027 Gasal)' },
+          { label: 'Akreditasi & Kurikulum', value: 'A · Kurikulum PAUD Merdeka' },
+          { label: 'Guru & Siswa', value: '1 guru · 19 siswa (11 L + 8 P) · 2 ruang kelas · 575 m²' },
+          { label: 'Kontak', value: '08114990035 · tkintegralalamiin1hidayatullah@yahoo.co.id' },
+        ],
+      },
+      paud2: {
+        name: 'PAUD Integral Al-Amin II',
+        badge: 'Mimika Baru (2025–2026)',
+        rows: [
+          { label: 'NPSN & Akreditasi', value: 'data belum tersedia' },
+          { label: 'Alamat', value: 'Jl. Padat Karya No. 4, Mimika Baru (2024–2026)' },
+          { label: 'PPDB & Kontak', value: 'Terdaftar di s.id/PPDBHidayatullah (2025–2026); kontak langsung: data belum tersedia' },
+        ],
+      },
+    };
+
+    let currentPage = 'beranda';
+    let activeUnit = 'sd';
+    let soundEnabled = true;
+    let tickerPaused = false;
+    let audioCtx = null;
+    let quizAnswers = {};
+    let heroPhotoIdx = 4;
+
+    function getAudioCtx() {
+      if (!soundEnabled) return null;
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+      return audioCtx;
+    }
+
+    function playClickSound() {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(760, now);
+      osc.frequency.exponentialRampToValueAtTime(240, now + 0.045);
+      gain.gain.setValueAtTime(0.14, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.05);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.055);
+    }
+
+    function playPageChime(idx) {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const base = 380 + (idx % 5) * 55;
+      [base, base * 1.25].forEach((freq, i) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now + i * 0.04);
+        gain.gain.setValueAtTime(0.08, now + i * 0.04);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.04 + 0.14);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now + i * 0.04);
+        osc.stop(now + i * 0.04 + 0.15);
+      });
+    }
+
+    function playPopSound(high = true) {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(high ? 520 : 320, now);
+      osc.frequency.exponentialRampToValueAtTime(high ? 960 : 180, now + 0.07);
+      gain.gain.setValueAtTime(0.12, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.08);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.09);
+    }
+
+    function playSwishSound(toDark) {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const duration = 0.28;
+      const bufferSize = Math.floor(ctx.sampleRate * duration);
+      const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+      const data = buffer.getChannelData(0);
+      for (let i = 0; i < bufferSize; i++) data[i] = (Math.random() * 2 - 1) * Math.sin((i / bufferSize) * Math.PI);
+      const noise = ctx.createBufferSource();
+      noise.buffer = buffer;
+      const filter = ctx.createBiquadFilter();
+      filter.type = 'bandpass';
+      filter.Q.value = 1.6;
+      filter.frequency.setValueAtTime(toDark ? 1800 : 420, now);
+      filter.frequency.exponentialRampToValueAtTime(toDark ? 380 : 1900, now + duration);
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(0.01, now);
+      gain.gain.linearRampToValueAtTime(0.22, now + 0.08);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+      noise.connect(filter);
+      filter.connect(gain);
+      gain.connect(ctx.destination);
+      noise.start(now);
+      noise.stop(now + duration);
+    }
+
+    function animateCounters() {
+      document.querySelectorAll('.stat-num').forEach(el => {
+        const target = Number(el.dataset.target || 0);
+        let cur = 0;
+        const step = Math.max(1, Math.ceil(target / 24));
+        clearInterval(el.__timer);
+        el.__timer = setInterval(() => {
+          cur += step;
+          if (cur >= target) {
+            el.textContent = target;
+            clearInterval(el.__timer);
+          } else {
+            el.textContent = cur;
+          }
+        }, 20);
+      });
+    }
+
+    function navigateTo(pageId, playAudio = true) {
+      const idx = PAGES.findIndex(p => p.id === pageId);
+      const safeIdx = idx === -1 ? 0 : idx;
+      const targetPage = PAGES[safeIdx];
+      if (playAudio) {
+        playClickSound();
+        playPageChime(safeIdx);
+      }
+      currentPage = targetPage.id;
+
+      document.querySelectorAll('.page-view').forEach(sec => {
+        const match = sec.dataset.page === targetPage.id;
+        sec.classList.toggle('hidden', !match);
+        sec.classList.remove('trans-descend', 'trans-slide', 'trans-zoom', 'trans-rise');
+        if (match) {
+          void sec.offsetWidth;
+          sec.classList.add(targetPage.anim);
+          sec.querySelectorAll('.reveal-text').forEach(el => {
+            el.classList.remove('reveal-text');
+            void el.offsetWidth;
+            el.classList.add('reveal-text');
+          });
+        }
+      });
+
+      if (targetPage.id === 'beranda') animateCounters();
+
+      document.querySelectorAll('.nav-pill, .mobile-pill').forEach(btn => {
+        const active = btn.dataset.goto === targetPage.id;
+        btn.className = btn.classList.contains('nav-pill')
+          ? (active
+              ? 'nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0 bg-emeraldDeep text-white shadow-sm'
+              : 'nav-pill btn-tactile px-2.5 py-1.5 rounded-lg whitespace-nowrap shrink-0 text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800')
+          : (active
+              ? 'mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold bg-emeraldDeep text-white'
+              : 'mobile-pill btn-tactile text-left px-3 py-2.5 rounded-xl text-xs font-semibold text-stone-700 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800');
+      });
+
+      const prevIdx = (safeIdx - 1 + PAGES.length) % PAGES.length;
+      const nextIdx = (safeIdx + 1) % PAGES.length;
+      document.getElementById('page-indicator').textContent = `${safeIdx + 1} / ${PAGES.length}`;
+      document.getElementById('prev-page-label').textContent = PAGES[prevIdx].label;
+      document.getElementById('next-page-label').textContent = PAGES[nextIdx].label;
+      document.getElementById('btn-prev-page').dataset.target = PAGES[prevIdx].id;
+      document.getElementById('btn-next-page').dataset.target = PAGES[nextIdx].id;
+      document.getElementById('progress-bar').style.width = `${((safeIdx + 1) / PAGES.length) * 100}%`;
+
+      try { history.replaceState(null, '', '#/' + targetPage.id); } catch (e) {}
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function renderUnit(key) {
+      const u = UNITS[key];
+      if (!u) return;
+      document.getElementById('unit-detail-card').innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-stone-200 dark:border-stone-800">
+          <div>
+            <div class="font-mono text-xs uppercase tracking-wider text-stone-500 dark:text-stone-400">Yayasan Pondok Pesantren Hidayatullah Mimika (AG0471)</div>
+            <h3 class="font-display text-xl sm:text-3xl font-bold text-emeraldDeep dark:text-white mt-1">${u.name}</h3>
+          </div>
+          <span class="self-start sm:self-center px-3 py-1 rounded-full font-mono text-xs font-bold bg-emeraldDeep/10 dark:bg-emerald-500/20 text-emeraldDeep dark:text-emerald-300 border border-emeraldDeep/20">${u.badge}</span>
+        </div>
+        <dl class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">
+          ${u.rows.map(r => `
+            <div class="border-b border-stone-100 dark:border-stone-800 pb-3">
+              <dt class="font-mono text-xs font-semibold uppercase tracking-wider text-ochre">${r.label}</dt>
+              <dd class="mt-1 text-sm text-stone-800 dark:text-stone-200 font-medium">${r.value}</dd>
+            </div>
+          `).join('')}
+        </dl>
+      `;
+    }
+
+    function renderGallery() {
+      const grid = document.getElementById('gallery-grid');
+      grid.innerHTML = galleryItems.map((item, idx) => `
+        <button type="button" data-gallery-idx="${idx}" class="gallery-item tilt-card btn-tactile text-left rounded-2xl overflow-hidden border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 hover:border-ochre group editorial-frame">
+          <div class="aspect-[4/3] bg-stone-100 dark:bg-stone-800 overflow-hidden">
+            <img src="${item.src}" alt="${item.title}" onerror="this.style.display='none';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          </div>
+          <div class="p-4 space-y-1">
+            <div class="text-xs font-bold text-emeraldDeep dark:text-white leading-snug">${item.title}</div>
+            <div class="font-mono text-[11px] text-stone-500 dark:text-stone-400">${item.source}</div>
+          </div>
+        </button>
+      `).join('');
+
+      grid.querySelectorAll('.gallery-item').forEach(btn => {
+        btn.addEventListener('click', () => {
+          playPopSound(true);
+          const item = galleryItems[Number(btn.dataset.galleryIdx)];
+          document.getElementById('lightbox-img').src = item.src;
+          document.getElementById('lightbox-caption').textContent = item.title;
+          document.getElementById('lightbox-source').textContent = item.source;
+          document.getElementById('lightbox-modal').classList.remove('hidden');
+        });
+      });
+    }
+
+    function renderQuiz() {
+      const box = document.getElementById('quiz-container');
+      const score = Object.keys(quizAnswers).filter(k => quizAnswers[k] === QUIZ_DATA[k].answer).length;
+      document.getElementById('quiz-score').textContent = `Skor: ${score} / ${QUIZ_DATA.length}`;
+
+      box.innerHTML = QUIZ_DATA.map((item, qIdx) => `
+        <div class="rounded-2xl bg-black/25 p-4 space-y-2.5 border border-white/10">
+          <div class="text-xs sm:text-sm font-semibold">${qIdx + 1}. ${item.q}</div>
+          <div class="flex flex-wrap gap-2">
+            ${item.options.map((opt, oIdx) => {
+              const chosen = quizAnswers[qIdx];
+              let cls = 'bg-white/10 hover:bg-white/20 border-white/20';
+              if (chosen !== undefined) {
+                if (oIdx === item.answer) cls = 'bg-emerald-500 border-emerald-300 text-white';
+                else if (oIdx === chosen) cls = 'bg-rose-500/80 border-rose-300 text-white';
+              }
+              return `<button type="button" data-q="${qIdx}" data-o="${oIdx}" class="quiz-opt btn-tactile min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-medium border ${cls}">${opt}</button>`;
+            }).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      box.querySelectorAll('.quiz-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const q = Number(btn.dataset.q);
+          const o = Number(btn.dataset.o);
+          quizAnswers[q] = o;
+          playPopSound(o === QUIZ_DATA[q].answer);
+          renderQuiz();
+        });
+      });
+    }
+
+    function renderSearch(query) {
+      const q = query.trim().toLowerCase();
+      const matches = q
+        ? SEARCH_INDEX.filter(i => i.title.toLowerCase().includes(q) || i.desc.toLowerCase().includes(q))
+        : SEARCH_INDEX;
+      const box = document.getElementById('search-results');
+      if (!matches.length) {
+        box.innerHTML = '<div class="text-xs text-stone-500 p-3">Tidak ada hasil cocok pada data 2024–2026.</div>';
+        return;
+      }
+      box.innerHTML = matches.map(m => `
+        <button type="button" data-jump="${m.page}" class="search-jump btn-tactile w-full text-left p-3 rounded-xl border border-stone-200 dark:border-stone-800 hover:border-ochre bg-ivory dark:bg-stone-950">
+          <div class="text-xs font-bold text-emeraldDeep dark:text-emerald-300">${m.title}</div>
+          <div class="text-[11px] text-stone-600 dark:text-stone-400 mt-0.5">${m.desc}</div>
+        </button>
+      `).join('');
+      box.querySelectorAll('.search-jump').forEach(b => {
+        b.addEventListener('click', () => {
+          document.getElementById('search-modal').classList.add('hidden');
+          navigateTo(b.dataset.jump, true);
+        });
+      });
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    function updateThemeUI(isDark) {
+      document.getElementById('theme-label').textContent = isDark ? 'Hitam' : 'Putih';
+    }
+
+    const canHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    function bindTiltCards() {
+      if (!canHover) return;
+      document.querySelectorAll('.tilt-card').forEach(card => {
+        if (card.dataset.tiltBound) return;
+        card.dataset.tiltBound = '1';
+        card.addEventListener('mousemove', e => {
+          const r = card.getBoundingClientRect();
+          const x = ((e.clientX - r.left) / r.width - 0.5) * 4;
+          const y = ((e.clientY - r.top) / r.height - 0.5) * -4;
+          card.style.transform = `perspective(900px) rotateX(${y}deg) rotateY(${x}deg)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      try {
+        if (localStorage.getItem('al_amin_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+          updateThemeUI(true);
+        }
+      } catch (e) {}
+
+      if (canHover) {
+        document.addEventListener('mousemove', e => {
+          document.documentElement.style.setProperty('--spotlight-x', e.clientX + 'px');
+          document.documentElement.style.setProperty('--spotlight-y', e.clientY + 'px');
+        });
+      }
+
+      // Swipe Left/Right on Mobile Touchscreens
+      let touchStartX = 0;
+      let touchStartY = 0;
+      document.addEventListener('touchstart', e => {
+        touchStartX = e.changedTouches[0].screenX;
+        touchStartY = e.changedTouches[0].screenY;
+      }, { passive: true });
+      document.addEventListener('touchend', e => {
+        const dx = e.changedTouches[0].screenX - touchStartX;
+        const dy = e.changedTouches[0].screenY - touchStartY;
+        if (Math.abs(dx) > 75 && Math.abs(dy) < 50) {
+          const idx = PAGES.findIndex(p => p.id === currentPage);
+          if (dx < 0) navigateTo(PAGES[(idx + 1) % PAGES.length].id, true);
+          else navigateTo(PAGES[(idx - 1 + PAGES.length) % PAGES.length].id, true);
+        }
+      }, { passive: true });
+
+      const initialHash = (window.location.hash || '').replace('#/', '');
+      navigateTo(PAGES.some(p => p.id === initialHash) ? initialHash : 'beranda', false);
+      renderUnit(activeUnit);
+      renderGallery();
+      renderQuiz();
+      renderSearch('');
+      bindTiltCards();
+      if (window.lucide) lucide.createIcons();
+
+      document.getElementById('btn-hero-next-photo').addEventListener('click', () => {
+        playPopSound(true);
+        heroPhotoIdx = (heroPhotoIdx + 1) % 5;
+        const item = galleryItems[heroPhotoIdx];
+        document.getElementById('hero-showcase-img').src = item.src;
+        document.getElementById('hero-showcase-title').textContent = item.title;
+        document.getElementById('hero-showcase-source').textContent = item.source;
+      });
+
+      document.querySelectorAll('[data-goto]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          navigateTo(btn.dataset.goto, true);
+          document.getElementById('mobile-menu').classList.add('hidden');
+          document.getElementById('btn-mobile-menu').setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.getElementById('btn-prev-page').addEventListener('click', e => navigateTo(e.currentTarget.dataset.target, true));
+      document.getElementById('btn-next-page').addEventListener('click', e => navigateTo(e.currentTarget.dataset.target, true));
+
+      document.addEventListener('keydown', e => {
+        if (document.activeElement && ['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+        const idx = PAGES.findIndex(p => p.id === currentPage);
+        if (e.key === 'ArrowRight') navigateTo(PAGES[(idx + 1) % PAGES.length].id, true);
+        if (e.key === 'ArrowLeft') navigateTo(PAGES[(idx - 1 + PAGES.length) % PAGES.length].id, true);
+      });
+
+      const RANDOM_FACTS = [
+        'AiMO 2026 Vietnam: M. Harun Gani Wahid (Kelas IX SMP) raih Medali Perunggu dari ±3.000 peserta / 24 negara.',
+        'SD Integral Al Amin (NPSN 60302797) terakreditasi A berlaku s.d. 2026 dengan ujian praktik pidato 3 bahasa kelas 6.',
+        'SMP Integral Hidayatullah (2026/2027) memiliki 121 siswa, 10 guru, 9 ruang kelas, 1 lab, dan luas tanah 40.000 m².',
+        'Program Tahfidz Al-Qur\'an di Sekolah Integral Al Amin memiliki syahadah hingga 10 juz.',
+        'SMA Integral Hidayatullah menggelar Gelar Karya P5 (17 Mar 2025) dan Pelatihan Canva bersama STKIP Hermon (26 Sep 2025).',
+      ];
+      document.getElementById('btn-random-fact').addEventListener('click', () => {
+        playPopSound(true);
+        const f = RANDOM_FACTS[Math.floor(Math.random() * RANDOM_FACTS.length)];
+        showToast(f);
+      });
+
+      let autoTimer = null;
+      document.getElementById('btn-autoplay').addEventListener('click', () => {
+        playClickSound();
+        if (autoTimer) {
+          clearInterval(autoTimer);
+          autoTimer = null;
+          document.getElementById('icon-auto-play').classList.remove('hidden');
+          document.getElementById('icon-auto-pause').classList.add('hidden');
+          document.getElementById('autoplay-label').textContent = 'Auto';
+          showToast('Presentasi otomatis dihentikan.');
+        } else {
+          document.getElementById('icon-auto-play').classList.add('hidden');
+          document.getElementById('icon-auto-pause').classList.remove('hidden');
+          document.getElementById('autoplay-label').textContent = 'Jeda';
+          showToast('Presentasi otomatis berjalan tiap 6 detik.');
+          autoTimer = setInterval(() => {
+            const idx = PAGES.findIndex(p => p.id === currentPage);
+            navigateTo(PAGES[(idx + 1) % PAGES.length].id, true);
+          }, 6000);
+        }
+      });
+
+      document.getElementById('btn-scroll-down').addEventListener('click', () => {
+        playClickSound();
+        document.getElementById('beranda-ringkasan').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      document.getElementById('btn-ringkas').addEventListener('click', e => {
+        playPopSound(true);
+        const on = document.body.classList.toggle('ringkas-mode');
+        e.currentTarget.setAttribute('aria-pressed', String(on));
+        document.getElementById('ringkas-label').textContent = on ? 'Lengkap' : 'Ringkas';
+        showToast(on ? 'Mode Ringkas aktif.' : 'Mode Lengkap aktif.');
+      });
+
+      document.getElementById('btn-ticker-toggle').addEventListener('click', () => {
+        playClickSound();
+        tickerPaused = !tickerPaused;
+        document.getElementById('ticker-track').classList.toggle('ticker-paused', tickerPaused);
+        document.getElementById('ticker-icon-pause').classList.toggle('hidden', tickerPaused);
+        document.getElementById('ticker-icon-play').classList.toggle('hidden', !tickerPaused);
+      });
+
+      document.getElementById('btn-shuffle-gallery').addEventListener('click', () => {
+        playPopSound(true);
+        galleryItems = [...galleryItems].sort(() => Math.random() - 0.5);
+        renderGallery();
+        bindTiltCards();
+      });
+
+      document.getElementById('btn-print').addEventListener('click', () => {
+        playClickSound();
+        window.print();
+      });
+
+      document.getElementById('btn-theme-toggle').addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        updateThemeUI(isDark);
+        playSwishSound(isDark);
+        const overlay = document.getElementById('theme-swish-overlay');
+        overlay.classList.remove('swish-active');
+        void overlay.offsetWidth;
+        overlay.classList.add('swish-active');
+        try { localStorage.setItem('al_amin_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      });
+
+      document.getElementById('btn-sound-toggle').addEventListener('click', () => {
+        soundEnabled = !soundEnabled;
+        document.getElementById('icon-sound-on').classList.toggle('hidden', !soundEnabled);
+        document.getElementById('icon-sound-off').classList.toggle('hidden', soundEnabled);
+        document.getElementById('sound-label').textContent = soundEnabled ? 'Suara' : 'Bisukan';
+        if (soundEnabled) playClickSound();
+      });
+
+      const mobileBtn = document.getElementById('btn-mobile-menu');
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileBtn.addEventListener('click', () => {
+        playClickSound();
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+
+      document.querySelectorAll('.unit-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          playClickSound();
+          activeUnit = btn.dataset.unit;
+          document.querySelectorAll('.unit-tab').forEach(b => {
+            const active = b.dataset.unit === activeUnit;
+            b.className = active
+              ? 'unit-tab btn-tactile shrink-0 px-4 py-2.5 rounded-xl text-xs font-bold bg-emeraldDeep text-white'
+              : 'unit-tab btn-tactile shrink-0 px-4 py-2.5 rounded-xl text-xs font-bold bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700';
+          });
+          renderUnit(activeUnit);
+        });
+      });
+
+      document.getElementById('btn-open-search').addEventListener('click', () => {
+        playPopSound(true);
+        document.getElementById('search-modal').classList.remove('hidden');
+        document.getElementById('search-input').focus();
+      });
+      document.getElementById('btn-close-search').addEventListener('click', () => {
+        playClickSound();
+        document.getElementById('search-modal').classList.add('hidden');
+      });
+      document.getElementById('search-input').addEventListener('input', e => renderSearch(e.target.value));
+
+      document.getElementById('btn-close-lightbox').addEventListener('click', () => {
+        playClickSound();
+        document.getElementById('lightbox-modal').classList.add('hidden');
+      });
+      document.getElementById('lightbox-modal').addEventListener('click', e => {
+        if (e.target.id === 'lightbox-modal') document.getElementById('lightbox-modal').classList.add('hidden');
+      });
+
+      document.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          playPopSound(true);
+          const text = btn.dataset.copy;
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              await navigator.clipboard.writeText(text);
+            } else {
+              const ta = document.createElement('textarea');
+              ta.value = text;
+              document.body.appendChild(ta);
+              ta.select();
+              document.execCommand('copy');
+              document.body.removeChild(ta);
+            }
+            showToast(`Disalin: ${text}`);
+          } catch (e) {
+            showToast('Gagal menyalin teks.');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
